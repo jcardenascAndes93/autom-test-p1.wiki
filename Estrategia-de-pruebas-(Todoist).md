@@ -1,5 +1,3 @@
-# Estrategia de pruebas (Todoist)
-
 ## 1. Tiempo y presupuesto
 
 Se cuenta con un tiempo total de 16 horas para el diseño de la suite de pruebas y su implementación. De este modo se busca realizar pruebas exploratorias sobre la aplicación para despues establecer una suite de pruebas de tipo end to end que permitan realizar regresiones.
