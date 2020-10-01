@@ -39,5 +39,5 @@ A continuación se listan los bugs encontrados a partir de la implementación de
 
 ## 8. Resultados de la ejecución de las pruebas
 * En este enlace se puede ver el reporte de la ejecución realizada sobre el apk limpio
-* En este enlace se puede ver el reporte de la ejecución realizada sobre el apk modificado
+* En este [enlace](https://apk-mod-report.web.app/) se puede ver el reporte de la ejecución realizada sobre el apk modificado
 
