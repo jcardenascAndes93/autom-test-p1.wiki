@@ -25,7 +25,7 @@ La suite de pruebas se basa en el proceso de desarrollo BDD _(Behavior-driven de
 
 ​Las pruebas BDD se ejecutan con la herramienta _Kraken_ basada en _Cucumber_ para correr pruebas sobre dispositivos Android. Adicionalmente, las pruebas para los dos apk se ejecutaron sobre un emulador Android.
 
-## 7 Bugs encontrados en el apk modificado
+## 7. Bugs encontrados en el apk modificado
 A continuación se listan los bugs encontrados a partir de la implementación de la estrategia de pruebas
 1. La opción de _cuentas_ no ejecuta ninguna acción (Se espera poder administrar las cuentas asociadas)
 2. La categoría _Todos los subreddits_ tiene el label del título incorrecto (Se espera que sea _Todos los subreddits_)
@@ -37,5 +37,7 @@ A continuación se listan los bugs encontrados a partir de la implementación de
 8. La sección _Subrredits suscritos_ no se muestra en el home
 9. La opción _Temas_ no permite cambiar el tema UI de la aplicación si no que abre el gestor de cuentas
 
-
+## 8. Resultados de la ejecución de las pruebas
+* En este enlace se puede ver el reporte de la ejecución realizada sobre el apk limpio
+* En este enlace se puede ver el reporte de la ejecución realizada sobre el apk modificado
 
