@@ -38,6 +38,6 @@ A continuación se listan los bugs encontrados a partir de la implementación de
 9. La opción _Temas_ no permite cambiar el tema UI de la aplicación si no que abre el gestor de cuentas
 
 ## 8. Resultados de la ejecución de las pruebas
-* En este enlace se puede ver el reporte de la ejecución realizada sobre el apk limpio
+* En este [enlace](https://clean-apk-report.web.app/) se puede ver el reporte de la ejecución realizada sobre el apk limpio
 * En este [enlace](https://apk-mod-report.web.app/) se puede ver el reporte de la ejecución realizada sobre el apk modificado
 
